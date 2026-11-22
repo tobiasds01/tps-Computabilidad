@@ -1,4 +1,6 @@
-# TP 4: Máquinas de Turing Computadoras (MTC)
+## TP 4: Máquinas de Turing Computables (MTC)
+
+En este trabajo práctico se implementan y prueban diversas Máquinas de Turing Computables (MTC) para realizar operaciones aritméticas, manipular cadenas y tomar decisiones.
 
 ## Actividad 1
 

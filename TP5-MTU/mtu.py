@@ -1,11 +1,15 @@
 from bidict import bidict
 
 simbolos = bidict({"0": "00", "1": "01", "b": "10"})
-estados = bidict({"0": "0", "1": "1"})
+estados = bidict({"0": "000", "1": "001", "2": "010", "3": "011", "4": "100", "5": "101"})
 movimientos = bidict({"R": "0", "L": "1"})
-transiciones = ['0000010', '0010000', '0101101']
-
-w = 'b01010101b'
+transiciones = ['00001000010', '00010001101', '00100001001'
+                '00101010000', '00110100100', '01000010000'
+                '01001010010', '01010011011', '01100001001'
+                '01101011011', '10000100010', '10001100010'
+                '10010101101'
+]
+w = 'b1111b'
 estadoActual = '0'
 posicionDelCabezal = 0
 
@@ -41,7 +45,7 @@ print("")
 
 
 def codificarPalabra(w):
-    while w.lenght() > 0:
+    while w.length() > 0:
         caracter = w[0]
 
 
